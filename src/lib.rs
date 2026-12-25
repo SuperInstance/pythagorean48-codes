@@ -11,7 +11,7 @@
 use serde::{Deserialize, Serialize};
 
 /// A vector encoded in one of 48 exact directions (6 bits)
-#[derive(Clone, Copy, Debug, Serialize, Deserialize, PartialEq, Eq, Hash)]
+#[derive(Clone, Copy, Debug, Serialize, Deserialize, PartialEq, Eq, Hash, Default)]
 pub struct TrustVector(pub u8);
 
 impl TrustVector {
@@ -99,12 +99,6 @@ impl TrustVector {
 
     pub fn bits(&self) -> f64 {
         5.58496
-    }
-}
-
-impl Default for TrustVector {
-    fn default() -> Self {
-        TrustVector(0)
     }
 }
 
