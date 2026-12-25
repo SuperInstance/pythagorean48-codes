@@ -18,11 +18,15 @@ A 48-direction compass rose where every vector lands exactly on the unit circle.
 
 ## Why 48?
 
-Forty-eight directions (`log₂(48) ≈ 5.585 bits per vector`) is enough granularity for most navigation, trust propagation, and consensus routing. But the key property isn't the angular resolution — it's that you can hop between vectors indefinitely and the encoding never drifts. Each `compose` operation produces another vector in the codebook. No rounding. No approximation. No accumulation.
+Forty-eight directions (`log₂(48) ≈ 5.585 bits per vector`) is enough granularity for most navigation, trust propagation, and consensus routing. But the key property isn't the angular resolution — it's that every one of them is exact. Send it, store it, compare it, a million hops: the same code means the same direction, to the last digit.
+
+**Adding up turns is another matter.** Turn by one of the 48 and then by another, and about three times out of four (1,688 of 2,304 pairs) the result is not one of the 48. No finite set of exact directions can avoid this, except the four quarter turns. Rounding back to the 48 after each turn drifts. To check exactly that a chain of turns closes, use `Trail` in [pythagorean48](https://github.com/SuperInstance/pythagorean48), or the ledger in [constraint-theory-core](https://github.com/SuperInstance/constraint-theory-core).
+
+The directions are not evenly spaced: the gaps go from 3.6° to 12.7°, so a direction can be off by up to 6.3°. The last four (21-20-29) have no swapped partners, so a quarter turn of those four is not in the set. The numbers 0 to 47 are not in order around the circle, and adding two numbers does not add two angles.
 
 ## Where it's used
 
-- **fleet-coordinate** — trust topology encoding. Agents propagate direction vectors through the fleet. After 10,000 hops, the direction is exactly what it started as.
+- **fleet-coordinate** — trust topology encoding. Agents pass a direction on through the fleet. After 10,000 hops, the direction is exactly what it started as.
 - **holonomy-consensus** — consensus verification. Cycle detection on directed trust graphs. Needs exact direction comparison. Float comparison would break on rounding.
 - **aboracle** — research note encoding. Mapping ideas to exact directions for spatial indexing.
 
@@ -62,7 +66,7 @@ Every vector fits in 16 bits. No floats. No loss.
 
 ## Install
 
-```bash
+There is no Python package on PyPI yet. The Python lines above show what it would look like.
 cargo add pythagorean48-codes
 ```
 
