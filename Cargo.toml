@@ -1,6 +1,6 @@
 [package]
 name = "pythagorean48-codes"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Shared 48-direction trust encoding for SuperInstance fleet agents"
 readme = "README.md"
