@@ -1,6 +1,5 @@
 # pythagorean48-codes
 
-
 ![CI](https://github.com/SuperInstance/pythagorean48-codes/actions/workflows/rust-ci.yml/badge.svg)
 
 ## Install
@@ -26,7 +25,6 @@ Latest release: **0.1.2** — [docs.rs](https://docs.rs/pythagorean48-codes) · 
 | 0.1.1 | 2026-12-25 | README: adding up two turns does not always give one of the 48 (616 of 2,304 pairs do). It used to say always. README: how far apart the dir |
 | 0.1.0 | 2026-05-07 | First version. |
 
-
 ## Meta
 
 **Domain:** other
@@ -34,7 +32,6 @@ Latest release: **0.1.2** — [docs.rs](https://docs.rs/pythagorean48-codes) · 
 **Depended by:** —
 **Implements:** Pythagorean-48 directional encoding — 48 compass points as exact integer pairs (...
 **Related:** —
-
 
 **Forty-eight exact directions. Zero drift, unlimited hops.**
 
@@ -88,13 +85,10 @@ Each direction is a Pythagorean triple `(xn/xd, yn/yd)` where `xn² + yn² = xd�
 
 Every vector fits in 16 bits. No floats. No loss.
 
-## Install
+## Python
 
-There is no Python package on PyPI yet. The Python lines above show what it would look like.
-cargo add pythagorean48-codes
-```
-
-Python package published to PyPI.
+There is no Python package on PyPI yet. The Python lines in the example above
+show what it would look like.
 
 ## License
 

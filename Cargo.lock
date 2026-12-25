@@ -13,7 +13,7 @@ dependencies = [
 
 [[package]]
 name = "pythagorean48-codes"
-version = "0.1.2"
+version = "0.1.3"
 dependencies = [
  "serde",
 ]
