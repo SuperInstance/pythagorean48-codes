@@ -3,6 +3,30 @@
 
 ![CI](https://github.com/SuperInstance/pythagorean48-codes/actions/workflows/rust-ci.yml/badge.svg)
 
+## Install
+
+```sh
+cargo add pythagorean48-codes
+```
+
+or in Cargo.toml:
+
+```toml
+[dependencies]
+pythagorean48-codes = "0.1.2"
+```
+
+Latest release: **0.1.2** — [docs.rs](https://docs.rs/pythagorean48-codes) · [source](https://github.com/SuperInstance/pythagorean48-codes) · [CHANGELOG](CHANGELOG.md)
+
+## Version history
+
+| Version | Released | What changed |
+|---|---|---|
+| 0.1.2 | 2026-12-25 | Released 2026-12-25. |
+| 0.1.1 | 2026-12-25 | README: adding up two turns does not always give one of the 48 (616 of 2,304 pairs do). It used to say always. README: how far apart the dir |
+| 0.1.0 | 2026-05-07 | First version. |
+
+
 ## Meta
 
 **Domain:** other

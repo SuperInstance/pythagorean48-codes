@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.2] - 2026-12-25
+
+### Documentation
+
+- README: install instructions, the latest version, and a version history.
+
 ## 0.1.1 - 2026-12-25
 
 - README: adding up two turns does not always give one of the 48 (616 of 2,304 pairs do). It used to say always.
